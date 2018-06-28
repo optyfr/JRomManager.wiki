@@ -1,0 +1,8 @@
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Folders.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings_Presets.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters_Menu.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters_nplayers.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters_catver.png)
