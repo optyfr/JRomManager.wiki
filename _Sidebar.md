@@ -1,4 +1,4 @@
 * [[Purpose]]
 * [[Profiles]]
 * [[Scanner]]
-  * [[Folders|Scanner]]
+  * [[Folders|Scanner#Folders]]
