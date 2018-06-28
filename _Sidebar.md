@@ -2,3 +2,5 @@
 * [[Profiles]]
 * [[Scanner]]
   * [[Folders|Scanner#Folders]]
+  * [[Settings|Scanner#Settings]]
+  * [[Filters|Scanner#Filters]]
