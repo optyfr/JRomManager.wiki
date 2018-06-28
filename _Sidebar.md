@@ -1,2 +1,2 @@
-* Purpose
+* [[Purpose]]
 * Profiles
