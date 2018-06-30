@@ -12,7 +12,7 @@
     * [[Software/Machine List|Profile-Viewer#the-softwaremachine-list]]
       * [[Keywords select|Profile-Viewer#keywords-selection]]
     * [[Entries list|Profile-Viewer#the-entries-list]]
-  * Scan
-  * Report
-  * Fix
-* General Settings
+  * [[Scan]]
+  * [[Report]]
+  * [[Fix]]
+* [[General Settings]]
