@@ -12,7 +12,9 @@ No available software/machines
 software/machines are available (complete) but not all
 * ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/disk_multiple_green.png)
 software/machines are all available (complete)  
-You can filter view by deselecting icon status in toolbar
+You can filter view by deselecting icon status in toolbar  
+## Export lists
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_MachineList_Menu.png)  
 # The Software/Machine list 
 This will show each filtered machines or software, depending of the software sets list selection.  
 Each entry has a colored icon in the first column:
@@ -34,8 +36,7 @@ Double click on cloneof, romof entries will jump and select onto that entry defi
 You can filter view by deselecting icon status in toolbar (no influence on scan/fix, just a temporary view filtering)  
 
 You can search for a game in toolbar, this will jump to first game starting with the name as you type in  
-  
-  
+
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_Machine_Menu.png)  
 At least, it's also possible to unselect individual entry, or even select by keywords:  
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_SelectByKeywords.png)  
