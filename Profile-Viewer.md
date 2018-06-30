@@ -26,14 +26,17 @@ software or machine is incomplete
 software or machine is complete  
 
 The status icon is determined has if mame was used, meaning that roms for clones are searched in a parent-clone relationship whatever the merge mode that was used  
+Icon state is also here for cloneof, romof, and sampleof  
+
 Double click on machine or software Name will try to launch mame (if mame/mess was used and status is green)  
 Double click on cloneof, romof entries will jump and select onto that entry definition  
-Icon state is also here for cloneof, romof, and sampleof  
+
 You can filter view by deselecting icon status in toolbar (no influence on scan/fix, just a temporary view filtering)  
+
 You can search for a game in toolbar, this will jump to first game starting with the name as you type in  
 
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_Machine_Menu.png)  
 At least, it's also possible to unselect individual entry, or even select by keywords:  
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_SelectByKeywords.png)  
-This will collect more or less intelligently keywords in parenthesis from game description, then you will be able to include and order by drag & drop on the right list, and when clicking on Filter button, this will select entries meeting the requirement, and unselect entries not meeting the requirement, or unselect entries where an entry with the same name has been already chosen (in respect with the preferred keyword order)
+This will collect more or less intelligently keywords in parenthesis from game description, then you will be able to include and order by drag & drop on the right list, and when clicking on the "Filter" button, this will select entries meeting the requirement, and unselect entries not meeting the requirement, or unselect entries when an entry with the same name has been already chosen (in respect with the preferred keyword order)
 # The Entries list  
