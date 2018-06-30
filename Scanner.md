@@ -63,20 +63,31 @@ If a clone entry have same name but different crc with an entry from parent, the
   * _Single clone_  
 If a clone entry have same name but different crc with an entry from parent, all the clone entries will be put in a subfolder (named by clone name)
   * _All clones_  
-If a clone entry have same name but different crc with an entry from parent, all the entries from all clones will be put in a subfolder (named by clone name)
+If a clone entry have same name but different crc with an entry from parent, all the entries from all clones will be put in subfolders (named by clone name)
   * _All clones even if no collision (but optimize between clones)_  
-Even if there is no collision with parent, all the entries from all clones will be put in a subfolder (named by clone name), excluding entries in common between clones
+Even if there is no collision with parent, all the entries from all clones will be put in subfolders (named by clone name), excluding entries in common between clones
   * _All clones even if no collision_  
-Even if there is no collision with parent, all the entries from all clones will be put in a subfolder (named by clone name)
+Even if there is no collision with parent, all the entries from all clones will be put in subfolders (named by clone name)
   * _All clones even if no collision (including disks)_  
-Even if there is no collision with parent, all the entries from all clones will be put in a subfolder (named by clone name), and the same will be made for disks (even if collision should never happen)
+Even if there is no collision with parent, all the entries from all clones will be put in subfolders (named by clone name), and the same will be made for disks (even if collision should never happen)
 
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings_Presets.png)  
 There is a contextual menu for presets, selecting a preset will automatically select/deselect many options...
 # Filters
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters.png)
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters_Menu.png)
-# Advanced Filters
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters.png)
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters_nplayers.png)
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters_catver.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters.png)  
+Here you can filter by systems, but also remove game clones, with disks, with samples, filter by cabinet type, display orientation, driver status, software support (only for software lists), or by year...  
+Be careful, even if the change is immediate in profile list, you will have to scan again before fixing...  
+## System filter
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters_Menu.png)  
+Filter by systems has a context menu that permit to select/unselect all/bios/software, or invert selection
+# Advanced Filters  
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters.png)  
+The advanced filters, specific to mame, need that you import some special files:  
+* nplayers.ini  
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters_nplayers.png)  
+As soon as you drop the nplayers.ini, you'll be able to filter by number of players (software list not supported)  
+A context menu will permit to rapidly select/deselect all, or invert selection
+* catver.ini  
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_AdvFilters_catver.png)  
+As soon as you drop the catver.ini, you'll be able to filter by games categories/subcategories (software list not supported)  
+A context menu will permit to rapidly select/deselect all/mature
