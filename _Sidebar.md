@@ -10,6 +10,7 @@
     * [[Software sets list|Profile-Viewer#the-software-sets-list]]
       * [[Export|Profile-Viewer#export-lists]]
     * [[Software/Machine List|Profile-Viewer#the-softwaremachine-list]]
+      * [[Keywords selection|Profile-Viewer#keywords-selection]]
     * [[Entries list|Profile-Viewer#the-entries-list]]
   * Scan
   * Report
