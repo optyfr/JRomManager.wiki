@@ -1,10 +1,10 @@
 # Folders
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Folders.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Folders.png)  
 This is where folders have to be defined, at least the Roms destination folder is mandatory, other are optional  
 You can define many sources, they will be used in the order they are added  
 Each field accept drag & drop from desktop
 # Settings
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings.png)  
 Here you will find the scanner settings for the current loaded profile :
 * **Calculate All SHA1**  
 Will calculate SHA1 for each file found in archives. Since decompressing file is needed, this will slow down scan process
@@ -58,7 +58,8 @@ Will first create zip files using internal compressor at compression level 1, th
   * _All clones even if no collision_  
   * _All clones even if no collision (including disks)_  
 
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings_Presets.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings_Presets.png)  
+There is a contextual menu for presets, selecting a preset will automatically select/deselect many options...
 # Filters
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters.png)
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Filters_Menu.png)
