@@ -35,6 +35,7 @@ You can filter view by deselecting icon status in toolbar (no influence on scan/
 
 You can search for a game in toolbar, this will jump to first game starting with the name as you type in  
 
+
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_Machine_Menu.png)  
 At least, it's also possible to unselect individual entry, or even select by keywords:  
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_SelectByKeywords.png)  
