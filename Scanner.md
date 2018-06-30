@@ -45,18 +45,31 @@ To create 7z files, will use SevenZipJBinding if available or otherwise external
 Will first create zip files using internal compressor at compression level 1, then torrentzip the file at the end using JtrrntZip
 * **Merge Mode**  
   * _Full merge (including bios)_  
+Use this mode to put all clones with parent including bios
   * _Merged (no bios)_  
+Use this mode to put all clones with parent, but bios will still be in a separate archive
   * _Non Merged (including bios and devices)_
+Will make each parent or clone in an independent archive, with all bios and devices files needed
   * _Non Merged (including bios)_  
+Will make each parent or clone in an independent archive, with all bios files needed, but not devices
   * _Non Merged (no bios)_  
+Will make each parent or clone in an independent archive, excluding bios and devices kept in separated archives. This is the preferred mode when building sets which bios has to be put in separate path (Recalbox for example)
   * _Split (default)_    
+Each parent, clone, bios, device, ... will be put in separate archive, excluding from clones entries in common with parent
 * **Collision Mode**  
+Only for Merged and Full merge
   * _Single file_  
+If a clone entry have same name but different crc with an entry from parent, the entry will be put in a subfolder (named by clone name)
   * _Single clone_  
+If a clone entry have same name but different crc with an entry from parent, all the clone entries will be put in a subfolder (named by clone name)
   * _All clones_  
+If a clone entry have same name but different crc with an entry from parent, all the entries from all clones will be put in a subfolder (named by clone name)
   * _All clones even if no collision (but optimize between clones)_  
+Even if there is no collision with parent, all the entries from all clones will be put in a subfolder (named by clone name), excluding entries in common between clones
   * _All clones even if no collision_  
+Even if there is no collision with parent, all the entries from all clones will be put in a subfolder (named by clone name)
   * _All clones even if no collision (including disks)_  
+Even if there is no collision with parent, all the entries from all clones will be put in a subfolder (named by clone name), and the same will be made for disks (even if collision should never happen)
 
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings_Presets.png)  
 There is a contextual menu for presets, selecting a preset will automatically select/deselect many options...
