@@ -10,8 +10,8 @@
     * [[Software sets list|Profile-Viewer#the-software-sets-list]]
       * [[Export|Profile-Viewer#export-lists]]
     * [[Software/Machine List|Profile-Viewer#the-softwaremachine-list]]
-      * [[Keywords%20selection|Profile-Viewer#keywords-selection]]
-    * [[Entries%20list|Profile-Viewer#the-entries-list]]
+      * [[Keywords_selection|Profile-Viewer#keywords-selection]]
+    * [[Entries_list|Profile-Viewer#the-entries-list]]
   * Scan
   * Report
   * Fix
