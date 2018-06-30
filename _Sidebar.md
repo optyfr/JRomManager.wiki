@@ -9,6 +9,7 @@
   * [[Profile Viewer|Profile-Viewer]]
     * [[Software sets list|Profile-Viewer#the-software-sets-list]]
     * [[Software/Machine List|Profile-Viewer#the-softwaremachine-list]]
+    * [[Entries list|Profile-Viewer#the-entries-list]]
   * Scan
   * Report
   * Fix
