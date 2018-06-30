@@ -7,8 +7,8 @@
     * [[Filters|Scanner#filters]]
     * [[Advanced Filters|Scanner#advanced-filters]]
   * [[Profile Viewer|Profile-Viewer]]
-    * Software sets list
-    * Software/Machine List
+    * [[Software sets list|Profile-Viewer#the-software-sets-list]]
+    * [[Software/Machine List|Profile-Viewer#the-software-sets-list]]
   * Scan
   * Report
   * Fix
