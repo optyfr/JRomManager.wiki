@@ -39,6 +39,7 @@ You can search for a game in toolbar, this will jump to first game starting with
 
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_Machine_Menu.png)  
 At least, it's also possible to unselect individual entry, or even select by keywords:  
+## Keywords selection
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer_SelectByKeywords.png)  
 This will collect more or less intelligently keywords in parenthesis from game description, then you will be able to include and order by drag & drop on the right list, and when clicking on the "Filter" button, this will select entries meeting the requirement, and unselect entries not meeting the requirement, or unselect entries when an entry with the same name has been already chosen (in respect with the preferred keyword order)
 # The Entries list  
