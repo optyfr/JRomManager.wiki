@@ -1,7 +1,7 @@
 * [[Purpose]]
 * [[Profiles]]
 * [[Scanner]]
-  * Configuration
+  * [[Configuration|Scanner]]
     * [[Folders|Scanner#folders]]
     * [[Settings|Scanner#settings]]
     * [[Filters|Scanner#filters]]
