@@ -44,9 +44,9 @@ At least, it's also possible to unselect individual entry, or even select by key
 This will collect more or less intelligently keywords in parenthesis from game description, then you will be able to include and order by drag & drop on the right list, and when clicking on the "Filter" button, this will select entries meeting the requirement, and unselect entries not meeting the requirement, or unselect entries when an entry with the same name has been already chosen (in respect with the preferred keyword order)
 # The Entries list  
 This list will show the entry content of a game, machine, or software, ... Sof there will roms, disks, and samples, with for each a status of availability and what we known about each those entries (name, size, crc, sha1, dump status, ...). The first column represent the status as represented by the following icons:  
-* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_black.png)  
+* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_black.png)
 Entry not scanned  
-* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_red.png)  
+* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_red.png)
 Entry not available or not valid
-* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_green.png)  
+* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_green.png)
 Entry available and valid
