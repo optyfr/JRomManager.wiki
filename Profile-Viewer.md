@@ -47,8 +47,6 @@ This list will show the entry content of a game, machine, or software, ... Sof t
 * ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_black.png)  
 Entry not scanned  
 * ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_red.png)  
-Entry not available  
-* ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_orange.png)  
-Entry available but not valid
+Entry not available or not valid
 * ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/icons/bullet_green.png)  
 Entry available and valid
