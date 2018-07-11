@@ -1,4 +1,5 @@
 * [[Purpose]]
+* [[Screenshots]]
 * [[Profiles]]
 * [[Scanner]]
   * [[Configuration|Scanner]]
