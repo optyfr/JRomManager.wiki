@@ -7,7 +7,7 @@ Each field accept drag & drop from desktop
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Settings.png)  
 Here you will find the scanner settings for the current loaded profile :
 * **Calculate All SHA1**  
-Will calculate SHA1 for each file found in archives. Since decompressing file is needed, this will slow down scan process
+Will calculate SHA1 for each file found in archives. Since decompressing file is needed, this will slow down scan process.  This is not normally needed since JRomManager detects potential CRC hash collision inside the same dat and thus force automatically SHA1/MD5 calculation on those CRC files... but since you may include archives files in dirscan not related with the current loaded Dat, this may finally had not detectable collision anyway
 * **Enable Multithreading**  
 Will use all available CPU cores when scanning and fixing, this may be slower with slow disks, gain will be <u>really</u> great with SSD
 * **Create missing sets**  
