@@ -30,8 +30,8 @@ Here is how to do:
    * FILENAME will just check file name
    * FILESIZE will check file name and file size
    * SHA1 will check file names, sizes, and data using SHA1 pieces from torrent
-1. Choose if you want to remove unknown files
-1. Choose if you want to remove wrong sized files (unavailable with FILENAME check mode)
+1. Choose if you want to remove unknown files (_Available since v1.9_)
+1. Choose if you want to remove wrong sized files (_Available since v1.9_)
 1. Press "Start"
 1. Wait until the end
 
