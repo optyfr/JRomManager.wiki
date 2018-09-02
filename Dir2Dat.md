@@ -1,3 +1,4 @@
+Available since v1.8
 ![Dir2Dat](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Dir2Dat.png)
 
 Permit to generate a dat file from a given directory  
