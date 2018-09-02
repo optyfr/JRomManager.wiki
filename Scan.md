@@ -5,7 +5,7 @@ When pressing "_scan_" button:
 All these operations are shown via this progress bar  
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Scanner_Scan_Progression.png)
 
-"_Report_" button will show what is fixable, partially fixable, not available, and good
+"_[[Report]]_" button will show what is fixable, partially fixable, not available, and good
 
-Nothing will be fixed, without pressing "_Fix_". If there is no fixes available, because no fixes are needed or because it's not possible to fixes with provided sources, the "_Fix_" button will be kept disabled, otherwise it will be enabled
+Nothing will be fixed, without pressing "_[[Fix]]_". If there is no fixes available, because no fixes are needed or because it's not possible to fixes with provided sources, the "_[[Fix]]_" button will be kept disabled, otherwise it will be enabled
 
