@@ -16,4 +16,5 @@
   * [[Scan]]
   * [[Report]]
   * [[Fix]]
+* [[Dir2Dat]]
 * [[General Settings]]
