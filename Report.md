@@ -9,6 +9,6 @@ Totally unavailable sets are show by default but can be entirely hidden using co
 
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_blue.png) Can be entirely recreated  
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_purple.png) Can be fixed  
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_orange.png) incomplete and not totally fixable  
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_red.png) not available  
-![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_green.png) complete set  
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_orange.png) Incomplete and not totally fixable  
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_red.png) Not available  
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/src/jrm/resources/folder_closed_green.png) Complete set  
