@@ -6,3 +6,5 @@
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/ProfileViewer.png)  
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Report.png)
 ![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/Dir2Dat.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/BatchTools_DirUpdater.png)
+![](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/BatchTools_TrntChk.png)
