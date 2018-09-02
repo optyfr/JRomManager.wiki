@@ -18,3 +18,19 @@ Unselecting the "dry run" mode then press "Start" button will effectively fix yo
 
 # Torrent Check
 ![Torrent Check](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/BatchTools_TrntChk.png)
+
+Will check your destination directories against torrent files
+
+Here is how to do:
+1. Drop all the torrent you need to check on first column, either one by one, or all
+1. Drop all the destination directory on the second column, either one by one, or all provided you selected in the same order than the corresponding torrent files
+1. Choose the check mode
+   * FILENAME will just check file name
+   * FILESIZE will check file name and file size
+   * SHA1 will check file names, sizes, and data using SHA1 pieces from torrent
+1. Choose if you want to remove unknown files
+1. Choose if you want to remove wrong sized files (unavailable with FILENAME check mode)
+1. Press "Start"
+1. Wait until the end
+
+
