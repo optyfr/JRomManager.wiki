@@ -1,4 +1,4 @@
-Available since v1.8
+_Available since v1.8_
 
 # Dir Updater
 ![Dir Updater](https://raw.githubusercontent.com/optyfr/JRomManager/master/JRomManager/doc/BatchTools_DirUpdater.png)
