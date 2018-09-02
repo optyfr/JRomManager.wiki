@@ -1,3 +1,4 @@
+When pressing "_scan_" button:
 1. The scanner will first read all files informations (recursively for sources dirs), read archive if any (entries, crc, ...) from all sources and destinations directories, including implicit directories (backup for example), and store in disk cache files (for next scan)
 1. Then it will compare the destination with declared machines/roms/disks in current loaded profile, to find fixes and add missing roms/disks available from sources or even somewhere else in the destination (especially when switching from merged to split mode)
 
