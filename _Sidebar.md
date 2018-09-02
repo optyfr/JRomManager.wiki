@@ -17,4 +17,7 @@
   * [[Report]]
   * [[Fix]]
 * [[Dir2Dat]]
+* [[Batch Tools]]
+  * [[Dir Updater|Batch-Tools#dir-updater]]
+  * [[Torrent Check|Batch-Tools#torrent-check]]
 * [[General Settings]]
