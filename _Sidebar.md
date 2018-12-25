@@ -21,3 +21,4 @@
   * [[Dir Updater|Batch-Tools#dir-updater]]
   * [[Torrent Check|Batch-Tools#torrent-check]]
 * [[General Settings]]
+* [[Server Mode|Server-mode#server-mode]]
