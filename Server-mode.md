@@ -6,22 +6,22 @@ This is the same package than the "JRomManager standalone", so it is installed t
 ## How to run (server side)?
 ### Manual launch
 - open a shell or a cmd window,
-- then "cd" into the jrommanager install dir 
-- run the following: java -cp JRomManager.jar jrm.server.Server --port=8080 --client=webclient --workpath=.
+- then `cd` into the jrommanager install dir 
+- run the following: `java -cp JRomManager.jar jrm.server.Server --port=8080 --client=webclient --workpath=.`
 ### As a service at boot
 #### On Windows
-- navigate into <jrommanager install dir>\wrapper\bin
-- run "InstallApp-NT.bat" this will install the service and make it autorun at next reboot
-- run "StartApp-NT.bat" to launch it immediately
+- navigate into `<jrommanager install dir>\wrapper\bin`
+- run `InstallApp-NT.bat` this will install the service and make it autorun at next reboot
+- run `StartApp-NT.bat` to launch it immediately
 #### On other OS
 - open a terminal
-- cd into <jrommanager install dir>/wrapper/bin
-- sudo ./launcher.sh install
-- sudo ./launcher.sh start
+- cd into `<jrommanager install dir>/wrapper/bin`
+- `sudo ./launcher.sh install`
+- `sudo ./launcher.sh start`
 ## How to use (client side)
 - Launch your favorite browser (chrome or firefox are preferred)
-- Point to http://<yourserver>:8080
-- You should start to see the web client app, otherwise you misconfigured something
+- Point to `http://<yourserver>:8080`
+- You should start to see the web client app, otherwise something goes wrong and you should start to see at log files
 ## Notable differences with standalone mode, limitations and words of caution
 - The filesystem exposed from the file/dir chooser is the one from your server NOT your client
 - If you need to send files or dir from your client machine to your server, then you can use "Manage file uploads" on "Profiles" tab, then drag & drop your files/dirs into the main file requester window
