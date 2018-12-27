@@ -13,7 +13,7 @@ This is the same package than the "JRomManager standalone", so it is installed t
 - navigate into `<jrommanager install dir>\wrapper\bin`
 - run `InstallApp-NT.bat` this will install the service and make it autorun at next reboot
 - run `StartApp-NT.bat` to launch it immediately
-#### On "*nix"
+#### On **nix*
 - open a terminal
 - cd into `<jrommanager install dir>/wrapper/bin`
 - `sudo ./launcher.sh installstart`
