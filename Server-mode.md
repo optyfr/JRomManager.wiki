@@ -13,11 +13,11 @@ This is the same package than the "JRomManager standalone", so it is installed t
 - navigate into `<jrommanager install dir>\wrapper\bin`
 - run `InstallApp-NT.bat` this will install the service and make it autorun at next reboot
 - run `StartApp-NT.bat` to launch it immediately
-#### On other OS
+#### On "*nix"
 - open a terminal
 - cd into `<jrommanager install dir>/wrapper/bin`
-- `sudo ./launcher.sh install`
-- `sudo ./launcher.sh start`
+- `sudo ./launcher.sh installstart`
+- If `launcher.sh` fails to install then retry the script after creating either `/etc/redhat-release` or `/etc/debian-release` with `touch` command, then delete it after installation succeeded
 ## How to use (client side)
 - Launch your favorite browser (chrome or firefox are preferred)
 - Point to `http://<yourserver>:8080`
