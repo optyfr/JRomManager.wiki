@@ -17,7 +17,10 @@ This is the same package than the "JRomManager standalone", so it is installed t
 - open a terminal
 - cd into `<jrommanager install dir>/wrapper/bin`
 - `sudo ./launcher.sh installstart`
-- If `launcher.sh` fails to install then retry the script after creating either `/etc/redhat-release` or `/etc/debian-release` with `touch` command, then delete it after installation succeeded
+##### Arch Linux and derived
+If `launcher.sh` fails to install then retry the script after creating either `/etc/redhat-release` or `/etc/debian-release` with `touch` command, then delete it after installation succeeded
+##### Gentoo Linux and derived
+openrc is **not** supported, use systemd or create your own openrc service script
 ## How to use (client side)
 - Launch your favorite browser (chrome or firefox are preferred)
 - Point to `http://<yourserver>:8080`
