@@ -22,3 +22,4 @@
   * [[Torrent Check|Batch-Tools#torrent-check]]
 * [[General Settings]]
 * [[Server Mode|Server-mode#server-mode]]
+* [[CLI Mode|CLI-mode#Cli-mode]]
