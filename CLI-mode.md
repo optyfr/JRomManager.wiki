@@ -21,32 +21,32 @@ If no args, take commands from input or pipe
 **fix**: Start to fix (after a scan)  
 **dirupdater**, **dirupd8r**: _dirupdater subcmd [args]_  
 &emsp;Query, configure, and start dirupdater batch processor  
-* lssrc: list source dirs
-* lssdr: list dat/dest pairs
-* clearsrc: Clear src dirs
-* clearsdr: Clear dat/dir pairs
-* addsrc: Add source dir to scan
-* addsdr: Add dat/dir pair to process
-* start: Start dirupdater processor
-* presets: dirupdater presets [zero_based_index preset_name]  
+* **lssrc**: list source dirs
+* **lssdr**: list dat/dest pairs
+* **clearsrc**: Clear src dirs
+* **clearsdr**: Clear dat/dir pairs
+* **addsrc**: Add source dir to scan
+* **addsdr**: Add dat/dir pair to process
+* **start**: Start dirupdater processor
+* **presets**: _dirupdater presets [zero_based_index preset_name]_  
 &emsp;show presets or set preset to a SDR profile
-* settings: dirupdater settings zero_based_index [key [value]]  
+* **settings**: _dirupdater settings zero_based_index [key [value]]_  
 &emsp;show setting(s) or set a setting from a SDR profile
-* help, ?: This help
+* **help**, **?**: This help
 
 **torrentchecker**, **trntchk**: _trntchk subcmd [args]_  
 &emsp;Query, configure, start torrentcheck batch processor  
-* lssdr: List all source/destination/result (SDR)
-* clearsdr: Clear SDR list
-* addsdr: trntchk addsdr source_dat_or_datdir destination_dir
-&emsp;add a source/destination (SDR)
-* start: trntchk start zero_based_index [-m checkmode] [-u] [-w] [-a]
-&emsp;Start torrentcheck process
-&emsp;use -m to change the checkmode from FILESIZE to FILENAME or SHA1
-&emsp;use -u to remove unknown files
-&emsp;use -w to remove wrong sized files (at least FILESIZE mode is required otherwise it will be ignored)
-&emsp;use -a to autodetect archived folders
-* help, ?: This help
+* **lssdr**: List all source/destination/result (SDR)
+* **clearsdr**: Clear SDR list
+* **addsdr**: _trntchk addsdr source_dat_or_datdir destination_dir_  
+&emsp;add a source/destination (SDR)  
+* **start**: _trntchk start zero_based_index [-m checkmode] [-u] [-w] [-a]_  
+&emsp;Start torrentcheck process  
+&emsp;use -m to change the checkmode from FILESIZE to FILENAME or SHA1  
+&emsp;use -u to remove unknown files  
+&emsp;use -w to remove wrong sized files (at least FILESIZE mode is required otherwise it will be ignored)  
+&emsp;use -a to autodetect archived folders  
+* **help**, **?**: This help
 
 **compressor**, **compress**: _compress -c compressor [-f|--force] file_or_directory_  
 &emsp;Compress a file or complete folder using ZIP, TZIP, SEVENZIP compressor format  
