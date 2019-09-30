@@ -1,8 +1,18 @@
-<u>usage</u>: jrm.JRomManagerCLI  
- -f,--file <arg>    Input file  
- -i,--interactive   Interactive shell  
-If no args, take commands from input or pipe
+<u>features</u>:  
+- mostly all operations from standalone version are handled
+- works with headless java on headless machines (or from ssh, tty, ...)
+- need a lot less memory (typically divided by 2)
+- substitution using system environment variable or java system properties, notation is $name or ${name} like with sh or bash
+- 3 working modes : interactive, file, standard input
 
+<u>usage</u>: _java -jar JRomManagerCLI-2.2.0.jar [args]_  
+<u>alternative usage</u>: _java -cp JRomManager.jar jrm.JRomManagerCLI [args]_  
+<u>args</u>:  
+&emsp;-f,--file <arg>    Input file  
+&emsp;-i,--interactive   Interactive shell  
+&emsp;If no args, take commands from standard input (or pipe)  
+
+<u>commands</u>:  
 **cd**: Change current profile directory  
 **pwd**: Show current profile directory  
 **set**: Get or set a property variable for substitution later  
