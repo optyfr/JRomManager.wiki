@@ -21,6 +21,19 @@ If no args, take commands from input or pipe
 **fix**: Start to fix (after a scan)  
 **dirupdater**, **dirupd8r**: _dirupdater subcmd [args]_  
 &emsp;Query, configure, and start dirupdater batch processor  
+* lssrc: list source dirs
+* lssdr: list dat/dest pairs
+* clearsrc: Clear src dirs
+* clearsdr: Clear dat/dir pairs
+* addsrc: Add source dir to scan
+* addsdr: Add dat/dir pair to process
+* start: Start dirupdater processor
+* presets: dirupdater presets [zero_based_index preset_name]  
+&emsp;show presets or set preset to a SDR profile
+* settings: dirupdater settings zero_based_index [key [value]]  
+&emsp;show setting(s) or set a setting from a SDR profile
+* help, ?: This help
+
 **torrentchecker**, **trntchk**: _trntchk subcmd [args]_  
 &emsp;Query, configure, start torrentcheck batch processor  
 **compressor**, **compress**: _compress -c compressor [-f|--force] file_or_directory_  
