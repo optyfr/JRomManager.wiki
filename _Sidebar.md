@@ -22,5 +22,5 @@
   * [[Torrent Check|Batch-Tools#torrent-check]]
 * [[General Settings]]
 * [[Server Mode|Server-mode#server-mode]]
-  * [[Feature comparison|Server-Mode-Features-Comparison]]
+  * [[Feature comparison|Modes-Features-Comparison]]
 * [[CLI Mode|CLI-mode#Cli-mode]]
