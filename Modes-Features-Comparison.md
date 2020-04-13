@@ -1,5 +1,5 @@
 |                | Standalone mode | CLI mode | Server mode | Full Server mode |
-|----------------|:---------------:|:---------:|:-----------:|:----------------:|
+|---------------:|:---------------:|:---------:|:-----------:|:----------------:|
 | **Common Usage** | Graphical Desktop OS | Batch scripts | Personal server & NAS | Internet server |
 | **Client Technology** | Swing | IO standard streams | SmartGWT | SmartGWT |
 | **Server Technology** | N/A | N/A | NanoHTTPd web server | Jetty web server + H2 database |
