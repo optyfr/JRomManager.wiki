@@ -21,8 +21,8 @@
   * [[Dir Updater|Batch-Tools#dir-updater]]
   * [[Torrent Check|Batch-Tools#torrent-check]]
 * [[General Settings]]
-* [[Server Mode]]
+* Server Mode
   * [[Simple Server Mode|Server-mode#server-mode]]
-  * [[Full Server Mode]]
+  * Full Server Mode
   * [[Feature comparison|Modes-Features-Comparison]]
 * [[CLI Mode|CLI-mode#Cli-mode]]
