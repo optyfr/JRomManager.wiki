@@ -22,7 +22,7 @@
   * [[Torrent Check|Batch-Tools#torrent-check]]
 * [[General Settings]]
 * Server Mode
-  * [[Simple Server Mode|Server-mode#server-mode]]
+  * [[Simple Server Mode|Simple-Server-mode#server-mode]]
   * Full Server Mode
   * [[Feature comparison|Modes-Features-Comparison]]
 * [[CLI Mode|CLI-mode#Cli-mode]]
