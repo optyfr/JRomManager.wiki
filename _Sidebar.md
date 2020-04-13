@@ -23,6 +23,6 @@
 * [[General Settings]]
 * Server Mode
   * [[Simple Server Mode|Simple-Server-mode#server-mode]]
-  * Full Server Mode
+  * [[Full Server Mode|Full-Server-mode#server-mode]]
   * [[Feature comparison|Modes-Features-Comparison]]
 * [[CLI Mode|CLI-mode#Cli-mode]]
