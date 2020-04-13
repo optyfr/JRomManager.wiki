@@ -12,7 +12,7 @@
 | **Multi‑Threading** | YES | YES | YES | YES |
 | **WebSocket** | N/A | N/A | YES | NO |
 | **Long Polling Request** | N/A | N/A | YES | YES |
-| **HTTP technology** | N/A | N/A | HTTP/1.1 | HTTP/1.1 +<br>HTTPS/2 with TLS 1.3 |
+| **HTTP technology** | N/A | N/A | HTTP/1.1 | HTTP/1.1 +<br>HTTPS/1.1 with TLS 1.3 +<br>HTTPS/2 with TLS 1.2 |
 
 # Side Notes
 * WebSocket is not very reliable over proxies and with slow networks, so it is not implemented on Full Server... Long Polling Request has to be used instead, furthermore HTTP/2 is performing very well to circumvent requests round trip overhead
