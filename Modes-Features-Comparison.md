@@ -18,4 +18,4 @@
 * WebSocket is not very reliable over proxies and with slow networks, so it is not implemented on Full Server... Long Polling Request has to be used instead, furthermore HTTP/2 is performing very well to circumvent requests round trip overhead
 * Multi-Account means that each user (system users for non server modes) will have its own working dir and settings
 * Multi-User means that one instance can handle multiple different users at the same time without conflict
-* FS access protection means that no user will have access to folders elsewhere than the ones defined starting from the base working path, if NO, then user will have access to the entire FileSystem based upon the jrommanager process current user
+* FS access protection means that no user will have access to folders elsewhere than the ones defined starting from the base working path, if NO, then user will have access to the entire FileSystem based upon the jrommanager process current user's rights
