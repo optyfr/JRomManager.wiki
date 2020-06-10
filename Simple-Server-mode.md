@@ -8,6 +8,7 @@ This is the same package than the "JRomManager standalone", so it is installed t
 - open a shell or a cmd window,
 - then `cd` into the jrommanager install dir 
 - run the following: `java -cp JRomManager.jar jrm.server.Server --port=8080 --client=webclient --workpath=.`
+If you don't have rights to write into the install dir, then you will have to set --workpath to an absolute path with write access rights and also set --client to an absolute path too
 ### As a service at boot
 #### On Windows
 - navigate into `<jrommanager install dir>\wrapper\bin`
