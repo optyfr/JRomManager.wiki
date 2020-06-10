@@ -1,4 +1,4 @@
-# Full Server mode
+# Full Server mode (since 2.4.0)
 ## Purpose
 To run JRomManager directly on the internet and serve files to users
 ## How to install?
@@ -7,7 +7,8 @@ This is the same package than the "JRomManager standalone", so it is installed t
 ### Manual launch
 - open a shell or a cmd window,
 - then `cd` into the jrommanager install dir 
-- run the following: `java -cp JRomManager.jar jrm.fullserver.FullServer --cert="path/to/cert.pfx" --client="./webclient" --workpath="path/to/working_base_path/"`
+- run the following: `java -cp JRomManager.jar jrm.fullserver.FullServer --cert="path/to/cert.pfx" --client="./webclient" --workpath="path/to/working_base_path/"`  
+If you don't have rights to write into the install dir, then you will have to set --workpath to an absolute path with write access rights and also set --client to an absolute path too
 ### As a service at boot
 #### On Windows
 -
@@ -17,6 +18,8 @@ This is the same package than the "JRomManager standalone", so it is installed t
 - Launch your favorite browser (chrome or firefox are preferred)
 - Point to `https://<yourserver>:<yourdefinedport>`
 - You should start to see the web client app, otherwise something goes wrong and you should start to see at log files
+- The initial login is username "admin", password "admin", and you can change it into the Admin sub Tab from the Settings main tab
+- If you choose a self-signed certificate or invalid certificate and use HTTPS, you could get strange behaviors with sub-requests (depend of the browser), the recommended way is to use a valid "Let's Encrypt" certificate with a real domain name (but you can still locally set it into your "/etc/hosts" file and make it point to 127.0.0.1)
 ## Notable differences with standalone mode, limitations and words of caution
 - The filesystem exposed from the file/dir chooser is the one from your server NOT your client
 - If you need to send files or dir from your client machine to your server, then you can use "Manage file uploads" on "Profiles" tab, then drag & drop your files/dirs into the main file requester window
