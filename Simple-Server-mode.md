@@ -21,7 +21,7 @@ If you don't have rights to write into the install dir, then you will have to se
 ##### Arch Linux and derived
 If `launcher.sh` fails to install then retry the script after creating either `/etc/redhat-release` or `/etc/debian-release` with `touch` command, then delete it after installation succeeded
 ##### Gentoo Linux and derived
-openrc is **not** supported, use systemd or create your own openrc service script
+*openrc* is **not** supported, use *systemd* or create your own openrc's service script
 ## How to use (client side)
 - Launch your favorite browser (chrome or firefox are preferred)
 - Point to `http://<yourserver>:8080`
