@@ -22,8 +22,8 @@ It is strongly recommended to set your `-Xmx#G` max memory value from java comma
 - Launch your favorite browser (chrome or firefox are preferred)
 - Point to `https://<yourserver>:<yourdefinedport>`
 - You should start to see the web client app, otherwise something goes wrong and you should start to see at log files
-- The initial login is username "admin", password "admin", and you can change it into the Admin sub Tab from the Settings main tab
-- If you choose a self-signed certificate or invalid certificate and use HTTPS, you could get strange behaviors with sub-requests (depend of the browser), the recommended way is to use a valid "Let's Encrypt" certificate with a real domain name (but you can still locally set it into your "/etc/hosts" file and make it point to 127.0.0.1)
+- The initial login is username *admin*, password *admin*, and you can change it into the "Admin" sub Tab from the "Settings" main tab
+- If you choose a self-signed certificate or invalid certificate and use HTTPS, you could get strange behaviors with sub-requests (depend of the browser), the recommended way is to use a valid "Let's Encrypt" certificate with a real domain name (but you can still locally set it into your `/etc/hosts` file and make it point to 127.0.0.1)
 ## Notable differences with standalone mode, limitations and words of caution
 - The filesystem exposed from the file/dir chooser is the one from your server NOT your client
 - If you need to send files or dir from your client machine to your server, then you can use "Manage file uploads" on "Profiles" tab, then drag & drop your files/dirs into the main file requester window
