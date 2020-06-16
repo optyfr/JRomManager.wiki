@@ -1,4 +1,4 @@
-# Full Server mode (since 2.4.0)
+# Full Server mode (since 2.4.1)
 ## Purpose
 To run JRomManager directly on the internet and serve files to users
 ## How to install?
