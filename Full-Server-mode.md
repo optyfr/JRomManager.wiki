@@ -20,7 +20,7 @@ It is strongly recommended to set your `-Xmx#G` max memory value from java comma
 - 
 ## How to use (client side)
 - Launch your favorite browser (chrome or firefox are preferred)
-- Point to `https://<yourserver>:<yourdefinedport>`
+- Point to `https://localhost:8443` or `https://<yourserver>:<yourdefinedport>` if you customized certificate and port
 - You should start to see the web client app, otherwise something goes wrong and you should start to see at log files
 - The initial login is username *admin*, password *admin*, and you can change it into the "Admin" sub Tab from the "Settings" main tab
 - If you choose a self-signed certificate or invalid certificate and use HTTPS, you could get strange behaviors with sub-requests (depend of the browser), the recommended way is to use a valid "Let's Encrypt" certificate with a real domain name (but you can still locally set it into your `/etc/hosts` file and make it point to 127.0.0.1)
