@@ -9,9 +9,9 @@ This is the same package than the "JRomManager standalone", so it is installed t
 - then `cd` into the jrommanager install dir 
 - run the following: `java -Dfile.encoding=UTF-8 -cp JRomManager.jar jrm.fullserver.FullServer --cert="path/to/cert.pfx" --client="./webclient" --workpath="path/to/working_base_path/"`  
 
-If you don't have rights to write into the install dir, then you will have to set --workpath to an absolute path with write access rights and also set --client to an absolute path too.  
+If you don't have rights to write into the install dir, then you will have to set `--workpath` to an absolute path with write access rights and also set `--client` to an absolute path too.  
 
-It is strongly recommended to set your -Xmx#G max memory value from java command line according to you server available memory, there is also the possibility to set a percentage of the available system RAM with -XX:MaxRAMPercentage=75.0 (for 75%)
+It is strongly recommended to set your `-Xmx#G` max memory value from java command line according to you server available memory, there is also the possibility to set a percentage of the available system RAM with `-XX:MaxRAMPercentage=75.0` (for 75%)
 
 ### As a service at boot
 #### On Windows
